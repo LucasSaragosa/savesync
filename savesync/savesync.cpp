@@ -496,8 +496,8 @@ int SaveSync::Run(const _STD vector<CommandLine::TaskArgument> &arguments)
                     {
                         _STD cerr << "- Failed to save attachment zip " << it->first << "!";
                     }
-                    /*_STD error_code c{};
-                    _STD filesystem::remove_all(tempDir, c);*/
+                    _STD error_code c{};
+                    _STD filesystem::remove_all(tempDir, c);
                 }
             }
         }
