@@ -1,6 +1,6 @@
 # Savesync
 
-SaveSync is a tool to deploy files from a Atlassian Jira issue right onto a device. 
+SaveSync is a tool to deploy files from an Atlassian Jira issue right onto a device. 
 Used for deploying files to applications in development on external devices such as
 iOS directly from a Jira issue.
 
